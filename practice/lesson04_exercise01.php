@@ -17,14 +17,14 @@
 // 使用例
 // $validator = (new Validator())
 //     ->addRule(ValidationRules::notEmpty(...))
-//     ->addRule(ValidationRules::minLength(5))
+//     ->addRule(ValidationRules::minLength(6))
 //     ->addRule(ValidationRules::maxLength(50))
 //     ->addRule(ValidationRules::isEmail(...));
 
 // テストデータ
 $tests = [
     'test@example.com' => true,
-    'a@b.c' => false, // 5文字未満
+    'a@b.c' => false, // 6文字未満
     '' => false, // 空
     'invalid-email' => false, // メール形式違反
 ];
